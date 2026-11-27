@@ -1,4 +1,3 @@
-
 # Juan Pablo Arenas Duran
 ### Software Developer | Full Stack con enfoque en Backend
 
@@ -56,7 +55,28 @@ Aplicación desarrollada para permitir a los estudiantes organizar sus calificac
 
 ---
 
-### 2. Proyectos Backend
+### 2. Plataforma Móvil Inteligente para Orientación Clínica y Apoyo Diagnóstico – HIC-FCV
+**Proyecto universitario de Ingeniería de Software | En desarrollo**
+
+Proyecto académico orientado al diseño y desarrollo de una plataforma tecnológica para apoyar los procesos de orientación clínica y apoyo diagnóstico en consulta externa del Hospital Internacional de Colombia (HIC-FCV).
+
+La solución contempla una aplicación móvil para facilitar la interacción con los usuarios y un panel web para apoyar la gestión y consulta de información. También plantea la incorporación de un componente de inteligencia artificial como apoyo a la orientación clínica.
+
+El propósito es contribuir a la continuidad de la atención y apoyar los procesos de consulta, sin reemplazar el criterio ni las decisiones del profesional de la salud.
+
+**Arquitectura y tecnologías contempladas:**
+- Aplicación móvil: React Native y Expo.
+- Panel web: React.
+- Backend: Node.js.
+- Base de datos: PostgreSQL.
+- Componente de inteligencia artificial: Python e integración con API de Claude.
+- Herramientas de diseño y desarrollo: Figma, Draw.io, Postman y Git/GitHub.
+
+**Estado:** Proyecto universitario en etapa de desarrollo.
+
+---
+
+### 3. Proyectos Backend
 En esta sección se incorporarán proyectos enfocados en desarrollo de servicios, lógica de negocio, APIs REST y persistencia de datos.
 
 **Tecnologías:** Java, Spring Boot, Python y MySQL.
@@ -65,7 +85,7 @@ En esta sección se incorporarán proyectos enfocados en desarrollo de servicios
 
 ---
 
-### 3. Integración de APIs y automatización
+### 4. Integración de APIs y automatización
 Proyectos orientados a la integración de servicios externos, procesamiento de información y automatización de procesos.
 
 **Tecnologías:** Python, Bash, APIs REST y Linux.
@@ -91,10 +111,10 @@ Agosto 2025 – Agosto 2026
 
 ## Formación académica
 
-**Ingeniería de Software**
+**Ingeniería de Software**  
 Universidad de La Salle — En curso.
 
-**Tecnólogo en Análisis y Desarrollo de Software**
+**Tecnólogo en Análisis y Desarrollo de Software**  
 Servicio Nacional de Aprendizaje (SENA) — Graduado en mayo de 2026.
 
 ---

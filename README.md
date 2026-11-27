@@ -4,7 +4,7 @@ Portafolio profesional de proyectos de desarrollo de software
 
 
 # Juan Pablo Arenas
-### Software Developer | Full Stack Developer con enfoque en Backend
+### Desarrollador de Software | Full Stack con enfoque en Backend
 
 Desarrollador de software en formación, con enfoque en backend y desarrollo de soluciones empresariales.
 

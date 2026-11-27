@@ -55,10 +55,10 @@ Aplicación desarrollada para permitir a los estudiantes organizar sus calificac
 
 ---
 
-### 2. Plataforma Móvil Inteligente para Orientación Clínica y Apoyo Diagnóstico – HIC-FCV
+### 2. Plataforma Móvil Inteligente para Orientación Clínica y Apoyo Diagnóstico
 **Proyecto universitario de Ingeniería de Software | En desarrollo**
 
-Proyecto académico orientado al diseño y desarrollo de una plataforma tecnológica para apoyar los procesos de orientación clínica y apoyo diagnóstico en consulta externa del Hospital Internacional de Colombia (HIC-FCV).
+Proyecto académico orientado al diseño y desarrollo de una plataforma tecnológica para apoyar los procesos de orientación clínica y apoyo diagnóstico en consulta externa.
 
 La solución contempla una aplicación móvil para facilitar la interacción con los usuarios y un panel web para apoyar la gestión y consulta de información. También plantea la incorporación de un componente de inteligencia artificial como apoyo a la orientación clínica.
 
